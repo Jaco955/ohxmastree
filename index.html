@@ -10,13 +10,14 @@
     <body>
         <h1>bocaj's cozy tri!</h1>
         <p>Hello my jolly folks, Jacob here :33</p>
+        <p id="count"></p>
         <div>
             <p>as we are a few kms away, you can send me your gifts here :33</p>
         </div>
         <div>
             <div id="trii">
                 
-            <img id="triPic" src="tri.jpg" alt="jolly xmas tri">
+            <img id="triPic" src="tri.png" alt="jolly xmas tri">
             </div>
 
         </div>
@@ -27,19 +28,24 @@
         <button id="hangButton">leave me a gift :33 </button>
         <button id="cancelButton" class="outline" hidden>cancel :[</button>
 
-        <dialog>
-            <form id="message">
+        <dialog id="writeBox">
+            <form id="form">
                 <h2>send me a christmas gift!</h2>
                 <p>Pick a gift:</p>
         <div id="picker">
-            <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
-            <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2"></label>
+            <div id="gifts">
+                <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
+            <label><input type="radio" name="gift" value=   "gift2.png"><img src="gift2.png" alt="Gift 2"></label>
             <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
-        <label for="nameInput">your name</label>
-        <input id="nameInput" type="text" maxlength="30" required>
- 
-        <label for="messageInput">your message</label>
-        <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+            </div>
+        </div>
+        <div class="fields">
+            <label for="nameInput">your name</label>
+            <input id="nameInput" type="text" maxlength="30" required>
+
+            <label for="messageInput">your message</label>
+            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+        </div>
  
         <p class="note">everyone who visits this page can read your message :]</p>
  
