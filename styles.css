@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: #f0f0f0;
+    color: darkgreen;
+    margin: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+
+}
+
+h1{
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 20px;
+}
+button{
+    background-color: darkgreen;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover{
+    size: 1.1em;
+    background-color: white;
+    color: darkgreen;
+    border: 2px solid darkgreen;
+    text-decoration: underline;
+}
+
+#trii {
+    position:relative;
+    width:fit-content;
+    margin: 10px auto;
+}
+
+#triPic {
+    display: block;
+    width: 400px;    
+    max-width: 80vw;
+    height: auto;
+}
+
+#trii.placing {
+    outline: 3px dashed gold;
+}
+
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#trii.placing .gift {
+    pointer-events: none;
+}
